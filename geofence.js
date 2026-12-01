@@ -1,6 +1,3 @@
-// geofence.js - Multi-Polygon Geofence Boundary Coordinates
-// Auto-generated from Fern Creek V7 (GeoJSON / KMZ)
-
 const geofencePolygons = [
   // Feature 1: FCFD Service Area (1,439 points)
   [
